@@ -1,0 +1,30 @@
+{
+  "title": "Medicaid coverage of GLP-1 drugs for weight loss, by U.S. state",
+  "upload_type": "dataset",
+  "description": "Which U.S. state Medicaid programs cover GLP-1 drugs (Wegovy, Zepbound) for weight loss alone, read from each state's own preferred drug list, pharmacy manual or coverage memo. Every row names and links the state document, quotes it word for word and gives the date it was checked. Copy of the CSV published at https://medcostclear.com/insurance/medicaid/, which is the primary, continuously updated version.",
+  "creators": [
+    {
+      "name": "MedCost Clear",
+      "affiliation": "Blue Tree Technology LLC"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Medicaid",
+    "GLP-1",
+    "obesity",
+    "semaglutide",
+    "tirzepatide",
+    "prior authorization",
+    "health policy",
+    "United States"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://medcostclear.com/insurance/medicaid/",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    }
+  ]
+}
