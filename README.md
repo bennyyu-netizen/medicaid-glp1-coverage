@@ -23,6 +23,8 @@ Which U.S. state Medicaid programs cover GLP-1 drugs (Wegovy, Zepbound) for weig
 
 MedCost Clear, "Medicaid coverage of GLP-1 drugs for weight loss, by state," https://medcostclear.com/insurance/medicaid/ (accessed <date>). Licensed CC BY 4.0.
 
+Archived snapshots on Zenodo: [doi:10.5281/zenodo.24972318](https://doi.org/10.5281/zenodo.24972318) (all versions). Cite the DOI for a fixed copy; use the web page for the current data.
+
 ## License and limits
 
 Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit MedCost Clear and link to the home page above.
